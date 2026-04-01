@@ -1,29 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\michael.lewellen\\SnakeGame\\SnakeGame.csproj": {}
+    "C:\\Users\\michael.lewellen\\SnakeGame-1\\SnakeGame.csproj": {}
   },
   "projects": {
-    "C:\\Users\\michael.lewellen\\SnakeGame\\SnakeGame.csproj": {
+    "C:\\Users\\michael.lewellen\\SnakeGame-1\\SnakeGame.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\michael.lewellen\\SnakeGame\\SnakeGame.csproj",
+        "projectUniqueName": "C:\\Users\\michael.lewellen\\SnakeGame-1\\SnakeGame.csproj",
         "projectName": "SnakeGame",
-        "projectPath": "C:\\Users\\michael.lewellen\\SnakeGame\\SnakeGame.csproj",
+        "projectPath": "C:\\Users\\michael.lewellen\\SnakeGame-1\\SnakeGame.csproj",
         "packagesPath": "C:\\Users\\michael.lewellen\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\michael.lewellen\\SnakeGame\\obj\\",
+        "outputPath": "C:\\Users\\michael.lewellen\\SnakeGame-1\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
           "C:\\Users\\michael.lewellen\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {

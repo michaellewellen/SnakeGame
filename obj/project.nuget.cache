@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "i3NWIpNiqPI=",
+  "dgSpecHash": "UFf+9VJWBUM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\michael.lewellen\\SnakeGame\\SnakeGame.csproj",
+  "projectFilePath": "C:\\Users\\michael.lewellen\\SnakeGame-1\\SnakeGame.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\michael.lewellen\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.10\\microsoft.netcore.app.ref.8.0.10.nupkg.sha512",
     "C:\\Users\\michael.lewellen\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.10\\microsoft.windowsdesktop.app.ref.8.0.10.nupkg.sha512",
